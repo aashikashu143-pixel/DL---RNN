@@ -195,7 +195,7 @@ print(f'Actual Price: {actual_prices[-1]}')
 
 
 
-python
+
 # Define RNN Model
 class RNNModel(nn.Module):
     # write your code here
