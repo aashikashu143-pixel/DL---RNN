@@ -213,6 +213,7 @@ class RNNModel(nn.Module):
 
 ## Training Loss Over Epochs Plot
 
+<img width="656" height="502" alt="Screenshot 2026-12-01 144153" src="https://github.com/user-attachments/assets/0741d06d-c798-4915-bbd8-9d0c87830f76" />
 
 
 
