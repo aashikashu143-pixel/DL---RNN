@@ -13,6 +13,7 @@ To develop a Recurrent Neural Network (RNN) model for predicting stock prices us
 
 ## Problem Statement and Dataset
 
+<img width="1067" height="342" alt="image" src="https://github.com/user-attachments/assets/1ee10562-3643-4c5d-9121-c5f248c3e145" />
 
 
 ## DESIGN STEPS
@@ -207,20 +208,31 @@ class RNNModel(nn.Module):
 # Write your code here
 
 
-```
+
 
 ### OUTPUT
 
 ## Training Loss Over Epochs Plot
 
+
+
+
+
 Include your plot here
 
 ## True Stock Price, Predicted Stock Price vs time
+
+<img width="925" height="625" alt="image" src="https://github.com/user-attachments/assets/bd2bf57a-1250-47cd-b651-3bd7dd0c2e9b" />
+
 
 Include your plot here
 
 ### Predictions
 Include the predictions on test data
+
+<img width="227" height="42" alt="image" src="https://github.com/user-attachments/assets/e37f6399-f22e-4fb0-94a9-4fa71f3c20e3" />
+
+
 
 ## RESULT
 Include your result here
